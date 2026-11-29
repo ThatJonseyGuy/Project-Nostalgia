@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api": {
+      "source": "./functions/api.ts",
+      "env": []
+    }
+  }
+}
