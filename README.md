@@ -7,25 +7,21 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 ## ✨ Features
 
 * **Protocol Compatibility:** Full support for the Minecraft Classic 0.30c protocol and the ClassiCube CPE (Classic Protocol Extension) standard.
+* **Flexible API Switching:** Seamlessly switch between ClassiCube's official API, custom server lists, or self-hosted/local authentication endpoints directly from the launcher or settings menu.
+* **Advanced Theme Engine:** Complete UI and visual overhaul system supporting multiple **Theme Types** (e.g., Retro Classic, Modern Dark, Minimalist, High-Contrast, and custom user-created themes).
 * **Modern Unity Rendering:** Enhanced lighting, smooth chunk meshing, custom shaders, and optional post-processing effects.
 * **High Performance:** Multithreaded chunk generation and greedy meshing for high frame rates, even on large maps.
-* **Custom UI & UX:** Overhauled inventory, server browser, and settings menus built with Unity UI.
 * **Cross-Platform Ready:** Easily buildable for Windows, macOS, Linux, and WebGL.
-* **Moddable Architecture:** Clean C# codebase designed for easy custom block types, texture packs, and client-side plugins.
+
 
 ---
 
 ## 🚀 Getting Started
 
-### Prerequisites
-* [Unity Hub](https://unity.com)
-* **Unity Editor** (Version `[e.g., 2022.3 LTS or Unity 6]`)
-* Git
-
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ThatJonseyGuy/Project-Nostalgia
    ```
 2. Open **Unity Hub**, click **Add**, and select the cloned project folder.
 3. Open the project in the Unity Editor and let it import all assets and packages.
