@@ -4,7 +4,7 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 
 ---
 
-## ✨ Features
+##  Features
 
 * **Protocol Compatibility:** Full support for the Minecraft Classic 0.30c protocol and the ClassiCube CPE (Classic Protocol Extension) standard.
 * **Flexible API Switching:** Seamlessly switch between ClassiCube's official API, custom server lists, or self-hosted/local authentication endpoints directly from the launcher or settings menu.
@@ -16,7 +16,7 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Installation
 1. Clone the repository:
@@ -29,7 +29,7 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 
 ---
 
-## 🎮 Controls
+##  Controls
 
 | Key | Action |
 | :--- | :--- |
@@ -45,7 +45,7 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [x] Core Classic 0.30c networking & packet handling
 - [x] Greedy meshing & chunk rendering
@@ -57,7 +57,7 @@ A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Cla
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome! 
 
@@ -69,13 +69,13 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📜 License
+##  License
 
 Distributed under the **[MIT / GPL-3.0]** License. See `LICENSE` for more information.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 * [ClassiCube](https://classicube.net) for keeping the Classic community alive and documenting the CPE protocol.
 * Inspired by the original Minecraft Classic 0.30c by Mojang.
