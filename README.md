@@ -1,6 +1,6 @@
 # Project-Nostalgia
 
-A custom, feature-rich Unity client built for **ClassiCube** and **Minecraft Classic (0.30c)** servers. Designed to bring modern rendering, smooth performance, and quality-of-life upgrades to the classic block-building experience.
+A custom, feature-rich Unity client built for **ClassiCube** and **ClassiClient** servers. Designed to bring modern rendering, smooth performance, and quality-of-life upgrades to the classic block-building experience.
 
 ---
 
